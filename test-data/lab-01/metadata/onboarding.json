@@ -1,0 +1,40 @@
+[
+  {
+    "data_flow_id": "100",
+    "data_flow_group": "lab01",
+    "source_system": "landing_files",
+    "source_format": "cloudFiles",
+    "source_details": {
+      "source_path_dev": "/Volumes/ingest_studio/landing/files/customers/"
+    },
+    "bronze_catalog_dev": "ingest_studio",
+    "bronze_database_dev": "sdp_meta_bronze",
+    "bronze_table": "customers",
+    "bronze_table_comment": "Customers from the landing volume",
+    "bronze_reader_options": {
+      "cloudFiles.format": "csv",
+      "header": "true",
+      "cloudFiles.inferColumnTypes": "true",
+      "cloudFiles.rescuedDataColumn": "_rescued_data"
+    }
+  },
+  {
+    "data_flow_id": "101",
+    "data_flow_group": "lab01",
+    "source_system": "landing_files",
+    "source_format": "cloudFiles",
+    "source_details": {
+      "source_path_dev": "/Volumes/ingest_studio/landing/files/orders/"
+    },
+    "bronze_catalog_dev": "ingest_studio",
+    "bronze_database_dev": "sdp_meta_bronze",
+    "bronze_table": "orders",
+    "bronze_table_comment": "Orders from the landing volume",
+    "bronze_reader_options": {
+      "cloudFiles.format": "csv",
+      "header": "true",
+      "cloudFiles.inferColumnTypes": "true",
+      "cloudFiles.rescuedDataColumn": "_rescued_data"
+    }
+  }
+]

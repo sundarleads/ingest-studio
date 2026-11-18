@@ -1,0 +1,32 @@
+Ingest Studio
+Copyright (c) 2026 Yougasundar Panneer Selvam. All rights reserved.
+
+This file lists the third-party parts of Ingest Studio. Each part has its own
+owner and its own licence. The LICENSE file does not apply to these parts.
+
+Included in this repository
+---------------------------
+1. Fonts
+   Folder:    src/ingest_studio/web/static/fonts/
+   Instrument Sans and JetBrains Mono.
+   Licence:   SIL Open Font License 1.1 (https://openfontlicense.org).
+
+Used, but not included
+----------------------
+These parts are installed or downloaded when you build, deploy or run
+the software:
+- Databricks Labs sdp-meta (databricks-labs-sdp-meta 0.1.0)
+  Source:  https://github.com/databrickslabs/sdp-meta
+  Owner:   Databricks, Inc.
+  Licence: Databricks License.
+  Ingest Studio writes the onboarding file for sdp-meta, and the load
+  pipeline runs sdp-meta. The repository does not include sdp-meta code.
+  The deploy script downloads the package from PyPI and checks its SHA-256
+  hash.
+- The Python packages in src/requirements.txt.
+
+Trademarks
+----------
+Databricks and Unity Catalog are trademarks of Databricks, Inc. Other
+names can be trademarks of their owners. This software is not a product of
+Databricks, Inc., and Databricks, Inc. does not endorse it.

@@ -1,0 +1,32 @@
+[project]
+name = "ingest-studio"
+version = "1.0.0"
+description = "From landing folder to bronze tables, with Databricks Labs sdp-meta"
+requires-python = ">=3.11"
+license = "LicenseRef-Proprietary"
+authors = [{ name = "Yougasundar Panneer Selvam" }]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B", "I", "UP", "S", "BLE", "SIM", "RUF"]
+ignore = ["RUF001", "RUF002", "RUF003"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101", "S105", "S106", "S107", "S108"]
+"test-data/**" = ["S311"]
+
+[tool.bandit]
+exclude_dirs = ["tests", "test-data"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["ingest_studio"]
+known-local-folder = ["conftest", "fakes"]

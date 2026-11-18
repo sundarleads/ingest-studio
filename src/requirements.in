@@ -1,0 +1,8 @@
+fastapi==0.142.2
+starlette==1.7.0
+uvicorn==0.53.0
+databricks-sdk==0.147.0
+pyarrow==25.0.1
+openpyxl==3.1.5
+charset-normalizer==3.5.2
+defusedxml==0.7.1

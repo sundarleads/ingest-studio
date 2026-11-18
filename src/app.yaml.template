@@ -1,0 +1,9 @@
+# The deploy script writes app.yaml from this template.
+command: ["python", "app.py"]
+env:
+  - name: INGEST_STUDIO_CATALOG
+    value: "__CATALOG__"
+  - name: INGEST_STUDIO_WAREHOUSE_ID
+    value: "__WAREHOUSE_ID__"
+  - name: INGEST_STUDIO_ADMINS
+    value: "__ADMINS__"
